@@ -24,7 +24,7 @@
 
 
 | **Search 화면1** | **Search 화면2** | 
-| :--------------: | :----: | 
+| :--------------: | :--------------: | 
 |<img width="550px" alt="Search1" src="https://user-images.githubusercontent.com/94733692/186593355-81ce7119-9f6f-4e59-9824-2e802fd0c97b.png">|<img width="550px" alt="Search2" src="https://user-images.githubusercontent.com/94733692/186593381-ad8d1c36-03e1-4364-ab60-139858faffe2.png">| 
 
 
